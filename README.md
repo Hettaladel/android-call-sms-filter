@@ -2,9 +2,10 @@
 
 > **Source code being recovered from the team archive. Report and description available on request.**
 
-**Date:** Spring 2026 (academic year 2025/2026) · 4th-year engineering (ING 4), module SEM (Embedded and Mobile Systems), University of Boumerdès (UMBB)
+**Date:** Spring 2026 (academic year 2025/2026) · 4th-year engineering (ING 4), module SEM (Mobile Operating Systems), University of Boumerdès (UMBB)
 **Supervisor:** Mr. Bitit
 **Team:** Adel Hettal, Abderrahmane Ferhat
+**Project summary (PDF):** [docs/project-summary.pdf](docs/project-summary.pdf)
 
 Android app that automatically blocks unwanted calls and SMS.
 
